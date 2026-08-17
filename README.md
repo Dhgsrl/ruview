@@ -490,6 +490,9 @@ See [`docs/adr/ADR-024-contrastive-csi-embedding-model.md`](docs/adr/ADR-024-con
 RuView ships a [Claude Code](https://docs.anthropic.com/en/docs/claude-code) plugin (and Codex prompt mirror) that wraps the whole workflow — onboarding, ESP32 setup, configuration, sensing apps, model training, advanced multistatic sensing, CLI/API/WASM, mmWave radar, and witness verification — as 9 skills, 7 `/ruview-*` commands, and 3 agents. It lives in [`plugins/ruview/`](plugins/ruview/README.md); the marketplace manifest is [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) at the repo root.
 
 ```bash
+# Don't have the Claude Code CLI yet? Install it first:
+curl -fsSL https://claude.ai/install.sh | bash
+
 # In Claude Code — add this repo as a plugin marketplace, then install:
 /plugin marketplace add ruvnet/RuView
 /plugin install ruview@ruview
