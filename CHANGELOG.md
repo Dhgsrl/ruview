@@ -44,6 +44,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Resolves the security audit raised in #443.
 
 ### Changed
+- **Docs: Claude Code CLI install prerequisite added to the plugin quickstarts.**
+  `README.md` (Claude Code & Codex Plugin section) and `plugins/ruview/README.md`
+  now show `curl -fsSL https://claude.ai/install.sh | bash` ahead of the
+  `/plugin marketplace add` / `/plugin install` steps, for readers who don't
+  already have the `claude` CLI installed.
 - **Docker image: build-time guard for the UI assets, plus a CI workflow that
   rebuilds and pushes on every change (closes #520, #514).** `docker/Dockerfile.rust`
   now `RUN`s a guard after `COPY ui/` that fails the build if any of

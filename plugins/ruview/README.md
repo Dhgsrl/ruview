@@ -7,6 +7,9 @@ Part of the **`ruview` marketplace** — manifest at the repo root: `.claude-plu
 ## Install / test
 
 ```bash
+# Don't have the Claude Code CLI yet? Install it first:
+curl -fsSL https://claude.ai/install.sh | bash
+
 # In Claude Code — add this repo as a plugin marketplace, then install:
 /plugin marketplace add ruvnet/RuView
 /plugin install ruview@ruview
